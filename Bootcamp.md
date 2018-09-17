@@ -6,7 +6,7 @@
 - Umstieg von JS auf TS
 - Umsetzung eines Taskboards
 - Testing mit Angular
-- Kennenlernen von REST
+- Kennenlernen von RESTful APIs
 
 ## Tag 1
 
