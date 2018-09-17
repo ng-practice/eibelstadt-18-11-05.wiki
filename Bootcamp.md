@@ -57,7 +57,6 @@ Ein _Feature_ ist beispielsweise:
 | Wenn das Taskboard geöffnet wird, kann ein einzelner Task angelegt werden                                                              |
 | Wenn ein Task angelegt wurde, wird er in einer Liste mit dem Titel _ToDo_ angezeigt.                                                   |
 | Wenn sich ein Task in der _ToDo_ befindet, kann dieser mit einem Klick gelöscht werden.                                                |
-| Wenn die Startseite geöffnet wird und der _Benutzername_ gespeichert ist, wird der Nutzer automatisch in den Chat-Room weitergeleitet. |
 
 ### Technische Hinweise
 
