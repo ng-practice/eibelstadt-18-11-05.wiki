@@ -69,9 +69,9 @@ Ein _Feature_ ist beispielsweise:
 | --------------------------------------------------------------------------------------------------------------------- |
 | Wenn ein Task angelegt wurde, wird er gespeichert.                                                                    |
 | Wenn das Taskboard nach dem Schließen des Browser erneut geöffnet wird, wird der angelegte Task nachwievor angezeigt. |
-| Wenn ein Task in Bearbeitung ist, soll dieser in der Liste `Doing` angezeigt werden.                                  |
-| Wenn ein Task in Bearbeitung ist, soll dieser nicht mehr in der Liste `ToDo` angezeigt werden.                        |
-| Wenn ein Task in Abgeschlossen ist, soll dieser nicht mehr in der Liste `Done` angezeigt werden.                      |
+| Wenn ein Task angelegt wurde, soll dieser nur in der Liste `ToDo` angezeigt werden.                                  |
+| Wenn ein Task in Bearbeitung ist, soll dieser nur in der Liste `Doing` angezeigt werden.                        |
+| Wenn ein Task in Abgeschlossen ist, soll dieser nur in der Liste `Done` angezeigt werden.                      |
 | Ein Task wird immer nur in einer Liste angezeigt.                                                                     |
 
 ### Technische Hinweise
