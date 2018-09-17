@@ -8,16 +8,6 @@
 - Testing mit Angular
 - Kennenlernen von RESTful APIs
 
-## Tag 1
-
-### Selbststudium
-
-|     | Video                                                                                                                   |
-| --- | ----------------------------------------------------------------------------------------------------------------------- |
-| 1   | [Angular 2 Dependency Injection (DI) Explained](https://egghead.io/courses/angular-2-dependency-injection-di-explained) |
-| 2   | [Understand Angular 2 Directives](https://egghead.io/courses/understand-angular-2-directives-in-depth)                  |
-| 3   | [Introduction to Reactive Programming](https://egghead.io/courses/introduction-to-reactive-programming)                 |
-
 ### Voraussetzung
 
 Bitte stelle sicher, dass die
@@ -73,8 +63,6 @@ Ein _Feature_ ist beispielsweise:
 - Die Funktionalität des Taskboards wird in einem eigenen Modul implementiert.
 - Komponenten kommunizieren durch `@Input`- und `@Output`-Bindings miteinander.
 
-## Tag 2
-
 ### Akzeptanzkriterien
 
 | Taskboard                                                                                                             |
@@ -100,7 +88,7 @@ Ein _Feature_ ist beispielsweise:
 - `SOP`: [**S**ame **O**rigin **P**olicy](https://de.wikipedia.org/wiki/Same-Origin-Policy)
 - `CORS`: [**C**ross **O**rigin **R**esource **S**haring](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS)
 
-## Tag 3
+## Optional
 
 Heute wirst du Unit- und Integrationstests schreiben.
 Nutze zur Formulierung der Tests die Akzeptanzkriterien aus den Vortagen.
@@ -120,10 +108,6 @@ Die folgende Liste zeigt, welche Techniken bei den Tests zum Einsatz kommen.
 - Dokumentation: [Angular's Test Guide](https://angular.io/guide/testing)
 - Beispiele: [GitHub Repository](https://github.com/ng-practice/mainz-2017-10-17/tree/master/src/app/book)
   - Die Tests befinden sich in den jeweiligen spec-Dateien (siehe `*.spec.ts`).
-
-## Tag 4 & 5
-
-Du wirst mit hoher Wahrscheinlichkeit noch weitere Tests vom Vortag implementieren.
 
 ### Akzeptanzkriterien
 
