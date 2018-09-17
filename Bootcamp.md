@@ -90,8 +90,6 @@ Ein _Feature_ ist beispielsweise:
 - Die Funktionalität des Taskboards wird in einem eigenen Modul implementiert.
 - Komponenten kommunizieren durch `@Input`- und `@Output`-Bindings miteinander.
 
-![Taskboard Grundausbau - Schritt 1](./assets/taskboard.001.jpeg)
-
 ## Tag 2
 
 ### Akzeptanzkriterien
@@ -111,8 +109,6 @@ Ein _Feature_ ist beispielsweise:
 - Die API wird durch einen Angular Service angesprochen, der den HttpClient nutzt.
 - Der zuvor geschriebene In-Memory Service und der Http Service haben die gleiche API.
 - Http- und In-Memory-Service sollen sich im IoC-Container einfach austauschen lassen.
-
-![Taskboard Grundausbau - Schritt 2](./assets/taskboard.002.jpeg)
 
 ##### Weitere Informationen zur Server-Kommunikation
 
