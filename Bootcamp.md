@@ -25,6 +25,8 @@ Erzeuge für den Chat eine neue Angular-Anwendung mit de CLI.
 ng new taskboard --prefix tb --style scss
 ```
 
+> **Hinweis** Du kannst im [Angular Cheat Sheet](https://github.com/ng-practice/wuppertal-2018-09-17/wiki/Angular-CLI-Cheat-Sheet) einige wichtige Commands nachschlagen, die du im Zuge dieser Aufgabe verwenden musst.
+
 #### Hinweis - Wann mache ich einen Commit?
 
 Oft fällt ist es zu Beginn nicht immer einfach den Zeitpunkt zu bestimmen, wann
