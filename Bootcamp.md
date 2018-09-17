@@ -35,23 +35,6 @@ Erzeuge für den Chat eine neue Angular-Anwendung mit de CLI.
 ng new taskboard --prefix tb --style scss
 ```
 
-Anschließend erstellst du unter https://github.com/ui-bootcamp ein neues
-Repository.
-Verwende hierbei bitte folgende Namens-Konvention, damit dein Coach das Projekt
-schnell finden kann:
-`[griechischer_buchstabe_deines_kurses]-[dein_vorname]-[chat]`
-
-Verknüpfe anschließend das Repository mit deiner Angular-Anwendung und führe
-einen initialen _Push_ aus.
-
-```bash
-# Remote hinzufügen
-git remote add origin https://github.com/ui-bootcamp/[griechischer_buchstabe_deines_kurses]-[dein_vorname]-[taskboard].git
-
-# Initialer Push
-git push --set-upstream origin master
-```
-
 #### Hinweis - Wann mache ich einen Commit?
 
 Oft fällt ist es zu Beginn nicht immer einfach den Zeitpunkt zu bestimmen, wann
