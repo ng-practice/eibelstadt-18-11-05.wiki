@@ -126,7 +126,7 @@ Die folgende Liste zeigt, welche Techniken bei den Tests zum Einsatz kommen.
 
 | Task bearbeiten                                                                                                   |
 | ----------------------------------------------------------------------------------------------------------------- |
-| Wenn ein auf einem Task ein Doppelklick ausgeführt wird, kann der Text des Tasks bearbeitet werden.               |
+| Wenn ein auf einem Task angeklickt wird, kann der Text des Tasks bearbeitet werden.               |
 | Wenn ein Task bearbeitet wird, kann der neue Text gespeichert werden.                                             |
 | Wenn ein Task bearbeitet wird, und dessen neuer Text gespeichert wird, wird der Editiermodus automatisch beendet. |
 
