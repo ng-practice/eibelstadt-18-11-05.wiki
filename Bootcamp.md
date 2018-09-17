@@ -11,7 +11,7 @@
 ### Voraussetzung
 
 Bitte stelle sicher, dass die
-[Bootcamp-API](https://github.com/ui-bootcamp/bootcamp-api) installiert ist und
+[Bootcamp-API](https://github.com/ng-practice/wuppertal-2018-09-17) installiert ist und
 jederzeit gestartet werden kann.
 
 ### Projekt konfigurieren
